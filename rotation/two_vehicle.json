@@ -1,0 +1,196 @@
+{
+  "raw_endpoints.csv": {
+    "sha256": "d12ae0e1251ad262d64c64c78a145c96f2c247d9cb080c6156f566b35e60a656",
+    "stages": {
+      "endpoint_only": [
+        {
+          "lower_s": "-inf",
+          "upper_s": -0.14,
+          "lower_closed": false,
+          "upper_closed": true
+        },
+        {
+          "lower_s": 0.14,
+          "upper_s": "inf",
+          "lower_closed": true,
+          "upper_closed": false
+        }
+      ],
+      "regular_only": [],
+      "rotation_only": [
+        {
+          "lower_s": -0.89,
+          "upper_s": 0.89,
+          "lower_closed": true,
+          "upper_closed": true
+        }
+      ],
+      "shared_multi": [
+        {
+          "lower_s": "-inf",
+          "upper_s": "inf",
+          "lower_closed": false,
+          "upper_closed": false
+        }
+      ],
+      "shared_envelope": [
+        {
+          "lower_s": "-inf",
+          "upper_s": "inf",
+          "lower_closed": false,
+          "upper_closed": false
+        }
+      ]
+    },
+    "zero_forbidden": {
+      "endpoint_only": false,
+      "regular_only": false,
+      "rotation_only": true,
+      "shared_multi": true,
+      "shared_envelope": true
+    },
+    "first_cell_overlap_mid_s": 0.14500000000000002,
+    "first_profile_node_overlap_s": 0.14,
+    "nearest_half_second_overlap_mid_s": 0.495,
+    "first_independent_contact_s": 0.13944730127402138,
+    "continuous": {
+      "first": "robot1",
+      "second": "robot2",
+      "status": "FAIL",
+      "min_interval_lower_bound_m": -0.04420540363057589,
+      "min_explored_lower_bound_m": -0.04420540363057589,
+      "min_final_leaf_lower_bound_m": -0.04420540363057589,
+      "min_sampled_distance_m": 0.0,
+      "min_sampled_time_s": 0.5,
+      "unresolved_interval_count": 0,
+      "unresolved_intervals": [],
+      "unresolved_leaf_count": 0,
+      "final_leaf_count": 1,
+      "contact_leaf_count": 1,
+      "final_leaf_axis_complete": true,
+      "final_leaf_max_boundary_error_s": 0.0,
+      "final_leaf_covered_duration_s": 1.0,
+      "check_horizon_s": 1.0,
+      "all_final_leaves_certified": false,
+      "start_check_pass": true,
+      "terminal_check_pass": true,
+      "start_distance_m": 0.002753499329897926,
+      "terminal_distance_m": 0.002753499329897934,
+      "refinement_count": 0,
+      "base_interval_count": 1,
+      "elapsed_s": 0.0016627000004518777,
+      "violation": {
+        "time_s": 0.5,
+        "distance_m": 0.0,
+        "intersection_area_m2": 9.143083788391305e-06,
+        "first_local_time_s": 0.5,
+        "second_local_time_s": 0.5,
+        "first_pose_xyyaw": [
+          0.0,
+          0.0,
+          0.2617993877991494
+        ],
+        "second_pose_xyyaw": [
+          0.15343354862866548,
+          0.21851756246985937,
+          0.9586244460514153
+        ],
+        "first_footprint": [
+          [
+            -0.06966040456026387,
+            -0.13084901133176502
+          ],
+          [
+            -0.125753738567243,
+            0.07849416114821219
+          ],
+          [
+            0.09703029178554658,
+            0.1381889621677929
+          ],
+          [
+            0.1531236257925257,
+            -0.07115421031218433
+          ],
+          [
+            -0.06966040456026387,
+            -0.13084901133176502
+          ]
+        ],
+        "second_footprint": [
+          [
+            0.18398919968243077,
+            0.07346451038655943
+          ],
+          [
+            0.006618595765420884,
+            0.19800645051162408
+          ],
+          [
+            0.13915673895072822,
+            0.3867651166702695
+          ],
+          [
+            0.3165273428677381,
+            0.2622231765452049
+          ],
+          [
+            0.18398919968243077,
+            0.07346451038655943
+          ]
+        ]
+      },
+      "distance_shift_m": 0.0
+    }
+  },
+  "control_endpoints.csv": {
+    "sha256": "a20d44eea7d232be51878f7cf8f18e4eee9c6dd83440a6366af86c9088add03a",
+    "stages": {
+      "endpoint_only": [],
+      "regular_only": [],
+      "rotation_only": [],
+      "shared_multi": [],
+      "shared_envelope": []
+    },
+    "zero_forbidden": {
+      "endpoint_only": false,
+      "regular_only": false,
+      "rotation_only": false,
+      "shared_multi": false,
+      "shared_envelope": false
+    },
+    "first_cell_overlap_mid_s": null,
+    "first_profile_node_overlap_s": null,
+    "nearest_half_second_overlap_mid_s": null,
+    "first_independent_contact_s": null,
+    "continuous": {
+      "first": "robot1",
+      "second": "robot2",
+      "status": "PASS",
+      "min_interval_lower_bound_m": -0.03571247792415451,
+      "min_explored_lower_bound_m": -0.03571247792415451,
+      "min_final_leaf_lower_bound_m": 0.0006860225515551155,
+      "min_sampled_distance_m": 0.008492925706421375,
+      "min_sampled_time_s": 0.5,
+      "unresolved_interval_count": 0,
+      "unresolved_intervals": [],
+      "unresolved_leaf_count": 0,
+      "final_leaf_count": 6,
+      "contact_leaf_count": 0,
+      "final_leaf_axis_complete": true,
+      "final_leaf_max_boundary_error_s": 0.0,
+      "final_leaf_covered_duration_s": 1.0,
+      "check_horizon_s": 1.0,
+      "all_final_leaves_certified": true,
+      "start_check_pass": true,
+      "terminal_check_pass": true,
+      "start_distance_m": 0.014246425036319304,
+      "terminal_distance_m": 0.014246425036319305,
+      "refinement_count": 10,
+      "base_interval_count": 1,
+      "elapsed_s": 0.004232499995850958,
+      "violation": null,
+      "distance_shift_m": 0.0
+    }
+  }
+}

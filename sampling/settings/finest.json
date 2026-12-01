@@ -1,0 +1,11 @@
+{
+  "elapsed_s": 190.85597376900114,
+  "group": "finest",
+  "geometry_time_step_s": 0.0025,
+  "max_arc_step_m": 0.00025,
+  "layers": [
+    1
+  ],
+  "pair_count_per_criterion": 66,
+  "workers": 6
+}

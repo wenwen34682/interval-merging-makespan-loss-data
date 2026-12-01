@@ -1,0 +1,381 @@
+{
+  "footprint_body_xy_m": [
+    [
+      -0.101153,
+      -0.108361
+    ],
+    [
+      -0.101153,
+      0.108367
+    ],
+    [
+      0.12949,
+      0.108367
+    ],
+    [
+      0.12949,
+      -0.108361
+    ]
+  ],
+  "active_durations_s": [
+    1.0,
+    1.0
+  ],
+  "starts_s": {
+    "robot1": 0.0,
+    "robot2": 0.0
+  },
+  "gcr_path_node_counts": [
+    1,
+    1
+  ],
+  "gcr_geometry": {
+    "sun_single": [],
+    "gcr_multi": [],
+    "collision_samples": 0,
+    "collision_samples_closed": 0,
+    "near_pair_count": 0,
+    "components": [],
+    "dwell_samples": [
+      100,
+      100
+    ],
+    "path_lengths_m": [
+      0.0,
+      0.0
+    ],
+    "collision_grid_closure_cells": 1,
+    "elapsed_s": 0.0009207999974023551
+  },
+  "gcr_endpoint_evidence": {
+    "intervals": [
+      {
+        "lower_s": "-inf",
+        "upper_s": -0.14,
+        "lower_closed": false,
+        "upper_closed": true
+      },
+      {
+        "lower_s": 0.14,
+        "upper_s": "inf",
+        "lower_closed": true,
+        "upper_closed": false
+      }
+    ],
+    "minimum_distances_m": {
+      "first_path_to_second_start_m": 0.0,
+      "second_path_to_first_start_m": 0.002753499329897917,
+      "first_final_to_second_path_m": 0.0027534993298979093,
+      "second_final_to_first_path_m": 0.0
+    },
+    "unsafe_local_time_runs": {
+      "first_path_to_second_start": [
+        [
+          0.14,
+          0.86
+        ]
+      ],
+      "second_path_to_first_start": [],
+      "first_final_to_second_path": [],
+      "second_final_to_first_path": [
+        [
+          0.14,
+          0.86
+        ]
+      ]
+    },
+    "start_start_unsafe": false,
+    "final_final_unsafe": false,
+    "impossible_for_all_d": false
+  },
+  "gcr_plus_endpoint_forbidden_intervals_s": {
+    "sun_single": [
+      {
+        "lower_s": "-inf",
+        "upper_s": -0.14,
+        "lower_closed": false,
+        "upper_closed": true
+      },
+      {
+        "lower_s": 0.14,
+        "upper_s": "inf",
+        "lower_closed": true,
+        "upper_closed": false
+      }
+    ],
+    "gcr_multi": [
+      {
+        "lower_s": "-inf",
+        "upper_s": -0.14,
+        "lower_closed": false,
+        "upper_closed": true
+      },
+      {
+        "lower_s": 0.14,
+        "upper_s": "inf",
+        "lower_closed": true,
+        "upper_closed": false
+      }
+    ]
+  },
+  "gcr_plus_endpoint_allows_tick_0": {
+    "sun_single": true,
+    "gcr_multi": true
+  },
+  "continuous_raw": {
+    "first": "robot1",
+    "second": "robot2",
+    "status": "FAIL",
+    "min_interval_lower_bound_m": -0.04420540363057589,
+    "min_explored_lower_bound_m": -0.04420540363057589,
+    "min_final_leaf_lower_bound_m": -0.04420540363057589,
+    "min_sampled_distance_m": 0.0,
+    "min_sampled_time_s": 0.5,
+    "unresolved_interval_count": 0,
+    "unresolved_intervals": [],
+    "unresolved_leaf_count": 0,
+    "final_leaf_count": 1,
+    "contact_leaf_count": 1,
+    "final_leaf_axis_complete": true,
+    "final_leaf_max_boundary_error_s": 0.0,
+    "final_leaf_covered_duration_s": 1.0,
+    "check_horizon_s": 1.0,
+    "all_final_leaves_certified": false,
+    "start_check_pass": true,
+    "terminal_check_pass": true,
+    "start_distance_m": 0.002753499329897917,
+    "terminal_distance_m": 0.0027534993298979093,
+    "refinement_count": 0,
+    "base_interval_count": 1,
+    "elapsed_s": 0.0030221999986679293,
+    "violation": {
+      "time_s": 0.5,
+      "distance_m": 0.0,
+      "intersection_area_m2": 9.143083788391336e-06,
+      "first_local_time_s": 0.5,
+      "second_local_time_s": 0.5,
+      "first_pose_xyyaw": [
+        0.0,
+        0.0,
+        0.2617993877991494
+      ],
+      "second_pose_xyyaw": [
+        0.15343354862866546,
+        0.21851756246985937,
+        0.9586244460514153
+      ],
+      "first_footprint": [
+        [
+          -0.06966040456026387,
+          -0.13084901133176502
+        ],
+        [
+          -0.125753738567243,
+          0.07849416114821219
+        ],
+        [
+          0.09703029178554658,
+          0.1381889621677929
+        ],
+        [
+          0.1531236257925257,
+          -0.07115421031218433
+        ],
+        [
+          -0.06966040456026387,
+          -0.13084901133176502
+        ]
+      ],
+      "second_footprint": [
+        [
+          0.18398919968243077,
+          0.07346451038655943
+        ],
+        [
+          0.006618595765420857,
+          0.19800645051162408
+        ],
+        [
+          0.13915673895072816,
+          0.3867651166702695
+        ],
+        [
+          0.31652734286773804,
+          0.2622231765452049
+        ],
+        [
+          0.18398919968243077,
+          0.07346451038655943
+        ]
+      ]
+    },
+    "distance_shift_m": 0.0
+  },
+  "true_contact_entry_s": 0.13944730127402138,
+  "true_contact_exit_s": 0.8605526987259786,
+  "first_contact_geometry": {
+    "time_s": 0.13944730127402138,
+    "first_xy_yaw_rad": [
+      0.0,
+      0.0,
+      0.07301443620756469
+    ],
+    "second_xy_yaw_rad": [
+      0.15343354862866546,
+      0.21851756246985937,
+      0.9586244460514153
+    ],
+    "first_yaw_deg": 4.1834190382206415,
+    "second_yaw_deg": 54.92513489681257,
+    "distance_m": 4.8024901516466916e-17,
+    "intersection_area_m2": 0.0,
+    "signed_support_gap_m": 5.551115123125783e-17
+  },
+  "last_contact_geometry": {
+    "time_s": 0.8605526987259786,
+    "first_xy_yaw_rad": [
+      0.0,
+      0.0,
+      0.4505843393907341
+    ],
+    "second_xy_yaw_rad": [
+      0.15343354862866546,
+      0.21851756246985937,
+      0.9586244460514153
+    ],
+    "first_yaw_deg": 25.816580961779355,
+    "second_yaw_deg": 54.92513489681257,
+    "distance_m": 4.002075126372243e-17,
+    "intersection_area_m2": 0.0,
+    "signed_support_gap_m": 5.551115123125783e-17
+  },
+  "checks_around_contact": [
+    {
+      "time_s": 0,
+      "first_xy_yaw_rad": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "second_xy_yaw_rad": [
+        0.15343354862866546,
+        0.21851756246985937,
+        0.9586244460514153
+      ],
+      "first_yaw_deg": 0.0,
+      "second_yaw_deg": 54.92513489681257,
+      "distance_m": 0.002753499329897917,
+      "intersection_area_m2": 0.0,
+      "signed_support_gap_m": 0.002753499329897935
+    },
+    {
+      "time_s": 0.13943730127402137,
+      "first_xy_yaw_rad": [
+        0.0,
+        0.0,
+        0.07300920021980871
+      ],
+      "second_xy_yaw_rad": [
+        0.15343354862866546,
+        0.21851756246985937,
+        0.9586244460514153
+      ],
+      "first_yaw_deg": 4.183119038220641,
+      "second_yaw_deg": 54.92513489681257,
+      "distance_m": 1.6591892171520055e-07,
+      "intersection_area_m2": 0.0,
+      "signed_support_gap_m": 1.6591892171291533e-07
+    },
+    {
+      "time_s": 0.1394573012740214,
+      "first_xy_yaw_rad": [
+        0.0,
+        0.0,
+        0.07301967219532068
+      ],
+      "second_xy_yaw_rad": [
+        0.15343354862866546,
+        0.21851756246985937,
+        0.9586244460514153
+      ],
+      "first_yaw_deg": 4.183719038220642,
+      "second_yaw_deg": 54.92513489681257,
+      "distance_m": 0.0,
+      "intersection_area_m2": 2.808981421489402e-14,
+      "signed_support_gap_m": -1.6591437468349568e-07
+    },
+    {
+      "time_s": 0.5,
+      "first_xy_yaw_rad": [
+        0.0,
+        0.0,
+        0.2617993877991494
+      ],
+      "second_xy_yaw_rad": [
+        0.15343354862866546,
+        0.21851756246985937,
+        0.9586244460514153
+      ],
+      "first_yaw_deg": 14.999999999999998,
+      "second_yaw_deg": 54.92513489681257,
+      "distance_m": 0.0,
+      "intersection_area_m2": 9.143083788391336e-06,
+      "signed_support_gap_m": -0.0030000000000000027
+    },
+    {
+      "time_s": 0.8605426987259787,
+      "first_xy_yaw_rad": [
+        0.0,
+        0.0,
+        0.4505791034029782
+      ],
+      "second_xy_yaw_rad": [
+        0.15343354862866546,
+        0.21851756246985937,
+        0.9586244460514153
+      ],
+      "first_yaw_deg": 25.81628096177936,
+      "second_yaw_deg": 54.92513489681257,
+      "distance_m": 0.0,
+      "intersection_area_m2": 3.2383272956734634e-14,
+      "signed_support_gap_m": -1.659143746557401e-07
+    },
+    {
+      "time_s": 0.8605626987259786,
+      "first_xy_yaw_rad": [
+        0.0,
+        0.0,
+        0.4505895753784901
+      ],
+      "second_xy_yaw_rad": [
+        0.15343354862866546,
+        0.21851756246985937,
+        0.9586244460514153
+      ],
+      "first_yaw_deg": 25.816880961779354,
+      "second_yaw_deg": 54.92513489681257,
+      "distance_m": 1.6591892168318395e-07,
+      "intersection_area_m2": 0.0,
+      "signed_support_gap_m": 1.6591892168515976e-07
+    },
+    {
+      "time_s": 1,
+      "first_xy_yaw_rad": [
+        0.0,
+        0.0,
+        0.5235987755982988
+      ],
+      "second_xy_yaw_rad": [
+        0.15343354862866546,
+        0.21851756246985937,
+        0.9586244460514153
+      ],
+      "first_yaw_deg": 29.999999999999996,
+      "second_yaw_deg": 54.92513489681257,
+      "distance_m": 0.0027534993298979093,
+      "intersection_area_m2": 0.0,
+      "signed_support_gap_m": 0.002753499329897935
+    }
+  ],
+  "contact_entry_basis": "crossing of the near side of B by A's extreme corner; positions and face membership checked at crossings"
+}

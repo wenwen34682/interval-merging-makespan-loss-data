@@ -1,0 +1,64 @@
+{
+  "r_m": 0.8203174371944226,
+  "d_m": 1.557878211525715,
+  "a_rad": 0.22197783986402403,
+  "g_rad": -0.03562766900236282,
+  "L_m": 4.790021883180789,
+  "pair_parameters": [
+    {
+      "j": 1,
+      "sign": -1,
+      "duration_h_ticks": 300,
+      "phase_b_rad": 0.12
+    },
+    {
+      "j": 2,
+      "sign": -1,
+      "duration_h_ticks": 196,
+      "phase_b_rad": 0.060825312344750714
+    },
+    {
+      "j": 3,
+      "sign": -1,
+      "duration_h_ticks": 151,
+      "phase_b_rad": 0.11716621902877836
+    },
+    {
+      "j": 4,
+      "sign": 1,
+      "duration_h_ticks": 211,
+      "phase_b_rad": 0.1125989274513837
+    },
+    {
+      "j": 5,
+      "sign": 1,
+      "duration_h_ticks": 204,
+      "phase_b_rad": 0.06685824048061112
+    },
+    {
+      "j": 6,
+      "sign": 1,
+      "duration_h_ticks": 270,
+      "phase_b_rad": 0.08690493414492705
+    }
+  ],
+  "plan": {
+    "plan_order": "4",
+    "instance_id": "B1_C12_C",
+    "topology": "chain",
+    "time_level": "common",
+    "n_vehicles": "12",
+    "replicate_block": "1",
+    "generation_seed": "2026111401",
+    "asymmetric_mechanism_in_block": "duration_only",
+    "applied_mechanism": "none",
+    "geometry_draw_block": "G1",
+    "topology_pair_id": "G1_N12_common",
+    "time_pair_id": "G1_chain_N12",
+    "scale_pair_id": "G1_chain_common",
+    "scale_parent_id": "B1_C12_C",
+    "vehicle_subset": "12-car parent; adds robot7..robot12 with connecting edges",
+    "max_configurations": "4",
+    "independent_collected_scene": "False"
+  }
+}
