@@ -2,6 +2,8 @@
 
 The dataset includes parking trajectories recorded in Gazebo simulations, benchmark inputs, computed schedules, and continuous-clearance validation results.
 
+[Data version used in the paper](https://github.com/wenwen34682/interval-merging-makespan-loss-data/tree/c9fd5bf65b5022b1ca5d62836b8ab2b9ef2958b2)
+
 | Files | Paper results |
 | --- | --- |
 | [Parking trajectories](parking/trajectories/), [footprint](parking/footprint.json), [recorded departures and stops](parking/sequential_dispatch.csv) | Rectangular vehicle footprint in Figure 3(c), twelve-vehicle paths in Figure 4, and the recorded sequential run in Figure 7(a). |
