@@ -1,0 +1,189 @@
+{
+  "id": "B2_C06_C",
+  "n": 6,
+  "plan": {
+    "plan_order": "8",
+    "instance_id": "B2_C06_C",
+    "topology": "chain",
+    "time_level": "common",
+    "n_vehicles": "6",
+    "replicate_block": "2",
+    "generation_seed": "2026111402",
+    "asymmetric_mechanism_in_block": "phase_only",
+    "applied_mechanism": "none",
+    "geometry_draw_block": "G2",
+    "topology_pair_id": "G2_N6_common",
+    "time_pair_id": "G2_chain_N6",
+    "scale_pair_id": "G2_chain_common",
+    "scale_parent_id": "B2_C12_C",
+    "vehicle_subset": "robot1..robot6 of 12-car formula",
+    "max_configurations": "4",
+    "independent_collected_scene": "False"
+  },
+  "reference": "base_footprint",
+  "footprint_m": [
+    [
+      -0.101153,
+      -0.108361
+    ],
+    [
+      -0.101153,
+      0.108367
+    ],
+    [
+      0.12949,
+      0.108367
+    ],
+    [
+      0.12949,
+      -0.108361
+    ]
+  ],
+  "interpolation": "piecewise linear x/y/unwrapped yaw; v/w metadata only; hold start before launch and final forever",
+  "vehicles": [
+    {
+      "name": "robot1",
+      "csv": "robot1.csv",
+      "duration_s": 52.0,
+      "center_m": [
+        0.0,
+        0.0
+      ],
+      "phase_rad": 0.0,
+      "path_length_analytic_m": 4.89569374717422,
+      "start": [
+        0.189640957053021,
+        -0.8107918725777195,
+        0.22976545916943802
+      ],
+      "final": [
+        -0.1441065614936566,
+        -0.8201100244263239,
+        6.109244872948099
+      ]
+    },
+    {
+      "name": "robot2",
+      "csv": "robot2.csv",
+      "duration_s": 52.0,
+      "center_m": [
+        1.5597600842513357,
+        0.0
+      ],
+      "phase_rad": 0.0,
+      "path_length_analytic_m": 4.89569374717422,
+      "start": [
+        1.7494010413043568,
+        -0.8107918725777195,
+        0.22976545916943802
+      ],
+      "final": [
+        1.4156535227576792,
+        -0.8201100244263239,
+        6.109244872948099
+      ]
+    },
+    {
+      "name": "robot3",
+      "csv": "robot3.csv",
+      "duration_s": 52.0,
+      "center_m": [
+        3.1195201685026714,
+        0.0
+      ],
+      "phase_rad": 0.0,
+      "path_length_analytic_m": 4.89569374717422,
+      "start": [
+        3.3091611255556925,
+        -0.8107918725777195,
+        0.22976545916943802
+      ],
+      "final": [
+        2.9754136070090147,
+        -0.8201100244263239,
+        6.109244872948099
+      ]
+    },
+    {
+      "name": "robot4",
+      "csv": "robot4.csv",
+      "duration_s": 52.0,
+      "center_m": [
+        4.679280252754007,
+        0.0
+      ],
+      "phase_rad": 0.0,
+      "path_length_analytic_m": 4.89569374717422,
+      "start": [
+        4.868921209807028,
+        -0.8107918725777195,
+        0.22976545916943802
+      ],
+      "final": [
+        4.535173691260351,
+        -0.8201100244263239,
+        6.109244872948099
+      ]
+    },
+    {
+      "name": "robot5",
+      "csv": "robot5.csv",
+      "duration_s": 52.0,
+      "center_m": [
+        6.239040337005343,
+        0.0
+      ],
+      "phase_rad": 0.0,
+      "path_length_analytic_m": 4.89569374717422,
+      "start": [
+        6.4286812940583635,
+        -0.8107918725777195,
+        0.22976545916943802
+      ],
+      "final": [
+        6.094933775511686,
+        -0.8201100244263239,
+        6.109244872948099
+      ]
+    },
+    {
+      "name": "robot6",
+      "csv": "robot6.csv",
+      "duration_s": 52.0,
+      "center_m": [
+        7.798800421256678,
+        0.0
+      ],
+      "phase_rad": 0.0,
+      "path_length_analytic_m": 4.89569374717422,
+      "start": [
+        7.988441378309699,
+        -0.8107918725777195,
+        0.22976545916943802
+      ],
+      "final": [
+        7.654693859763022,
+        -0.8201100244263239,
+        6.109244872948099
+      ]
+    }
+  ],
+  "static_environment": {
+    "arena_m": [
+      -2.2,
+      20.2,
+      -2.2,
+      4.2
+    ],
+    "interior_obstacles": [],
+    "continuous_wall_lower_bound_m": 1.1984730976950502
+  },
+  "analytic_center_bounds_m": [
+    -0.8326746983246642,
+    8.631475119581342,
+    -0.8326746983246642,
+    0.8326746983246642
+  ],
+  "arena_area_m2": 143.35999999999999,
+  "global_vehicle_density_per_m2": 0.041852678571428575
+}

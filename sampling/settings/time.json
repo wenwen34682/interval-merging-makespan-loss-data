@@ -1,0 +1,11 @@
+{
+  "elapsed_s": 12.653275259996008,
+  "group": "time",
+  "geometry_time_step_s": 0.005,
+  "max_arc_step_m": 0.001,
+  "layers": [
+    1
+  ],
+  "pair_count_per_criterion": 66,
+  "workers": 8
+}

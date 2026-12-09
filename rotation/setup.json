@@ -1,0 +1,18 @@
+{
+  "footprint_file": "../parking/footprint.json",
+  "pivot_vehicle": "robot1",
+  "pivot_frame": "base_footprint",
+  "pivot_xy_m": [
+    0,
+    0
+  ],
+  "heading_initial_rad": 0,
+  "heading_final_rad": 0.5235987755982988,
+  "duration_s": 1,
+  "heading_interpolation": "linear",
+  "control_vehicle": "robot2",
+  "control_translation_xy_m": [
+    0.02,
+    0
+  ]
+}

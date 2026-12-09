@@ -1,0 +1,11 @@
+{
+  "root_creation_to_batch_complete_wall_s": 1217.5202145576477,
+  "global_limit_s": 14400,
+  "global_limit_satisfied": true,
+  "includes_implementation_preflight_and_preparation": true,
+  "stage_process_wall_s": 608.3850111949723,
+  "io_timing_scope": "JSON/CSV helpers and NPZ measured; raw CSV writes folded into generation and reads into load/profile; no independent all-process I/O total",
+  "preflight_wall_s": 0.14004691399168223,
+  "root_creation_to_report_wall_s": 1471.2638387680054,
+  "saved_result_audit_s": 0.1411351879942231
+}
