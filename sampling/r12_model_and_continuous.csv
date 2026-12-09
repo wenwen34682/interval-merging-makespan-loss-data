@@ -1,7 +1,0 @@
-﻿criterion,tick,delta_s,status,lower_m,witness,unresolved,shared_envelope_allowed,shared_multi_allowed
-clearance_0_10,135,2.7,FAIL,-0.0025535147193881808,9.289999999999996,0,[],[]
-clearance_0_10,136,2.72,FAIL,-0.007385616644775342,9.269999999999992,0,[],[]
-clearance_0_10,137,2.74,FAIL,-0.010526226906971511,9.259999999999996,0,[],[]
-original_contact,135,2.7,PASS,0.00245601549056475,,0,[],"[""baseline/L1"",""time/L1"",""arc/L1"",""arc/L2"",""joint/L1"",""joint/L2"",""finest/L1""]"
-original_contact,136,2.72,PASS,1.8888512650076577e-05,,0,[],"[""finest/L1""]"
-original_contact,137,2.74,FAIL,-0.01052622690697151,9.6,0,[],[]

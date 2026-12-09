@@ -1,3 +1,0 @@
-schedule,nominal_plan_s,worst_stop_from_nominal_zero_s,worst_actual_first_to_last_s,optimal_bound_s,gap,continuous_pass,continuous_fail,continuous_unresolved,continuous_lower_bound_m
-nominal,20.740000000000002,20.76,20.78,20.740000000000002,0.0,59,7,0,
-robust,20.740000000000002,20.76,20.78,20.740000000000002,0.0,66,0,0,0.10000740117959936
